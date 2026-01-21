@@ -1,0 +1,43 @@
+body{
+    display: grid;
+    grid-template-columns: 25% 50% 25%;
+    grid-template-rows: 75vh 25vh;
+    padding: 1rem;
+    grid-template-areas:
+        "aside main nav"
+        "footer footer nav";
+}
+
+
+aside, main, nav, footer{
+    padding: 1rem;
+}
+
+aside{
+    grid-area: aside;
+    background-color: green;
+}
+
+main{
+    grid-area: main;
+    background-color: rgb(5, 240, 5);
+}
+
+nav{
+    grid-area: nav;
+    background-color: rgb(176, 238, 176);
+}
+
+footer{
+    grid-area: footer;
+    background-color: rgb(21, 39, 21);
+}
+
+.image{
+    border: 2px dotted rgb(1, 17, 1);
+    border-radius: 8px;
+    height: 100px;
+    width: 100px;
+    box-shadow:5px 5px 10px blue;
+}
+

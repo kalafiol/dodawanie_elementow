@@ -1,0 +1,44 @@
+
+body{
+    display: grid;
+    grid-template-columns: 25% 50% 25%;
+    grid-template-rows: 25vh 75vh;
+    grid-template-areas:
+        "nav header aside"
+        "nav main aside";
+}
+
+nav{
+    grid-area: nav;
+    background-color: #87CEEB;
+    padding: 1rem;
+}
+
+header{
+    grid-area: header;
+    background-color: #1E90FF;
+    padding: 1rem;
+    color: black;
+}
+
+main{
+    grid-area: main;
+    background-color: #B0C4DE;
+    padding: 1rem;
+}
+
+aside {
+    grid-area: aside;
+    background-color: #4682B4;
+    padding: 1rem;
+}
+
+
+.task {
+    background-color: white;
+    border: 2px solid rgb(4, 4, 65);
+    border-radius: 10px;
+    height: 8rem;
+    width: 25rem;
+    display: block;
+}
